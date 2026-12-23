@@ -1,49 +1,44 @@
-### Hi, I'm Ahmed  👋
+# Hi there, I'm Ahmed 👋
 
- <img align="right" alt="GIF" src="https://github.com/AhmedYousef/AhmedYousef/blob/main/coffee-laptop-mouse.gif?raw=true" width="450" height="320" />
+### Senior Backend Software Engineer
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge)][linkedin]
 
-## Senior Backend Software Engineer
-- 👯 Looking to collaborate on Open Source Project
-- 💬 Ask me about developing habits
-- 📫 How to reach me: [twitter]
-- ⚡ Fun fact: I absolutely adore the nostalgic scent of old books
+<img align="right" alt="Coffee, laptop and mouse animation" src="https://github.com/AhmedYousef/AhmedYousef/blob/main/coffee-laptop-mouse.gif?raw=true" width="380" />
 
+I build backends with **Node.js** and **TypeScript**, and I've been writing software for **6+ years**. Grab a coffee ☕ and have a look around.
 
+- 🤝 I'd love to team up on **open source projects**
+- 🌱 Ask me about **building good habits**
+- 📫 The best way to reach me is [LinkedIn][linkedin]
+- 📚 Fun fact: I absolutely adore the nostalgic scent of old books
 
-### Talk with me, I'm kinda awesome:
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/linkedin" />][linkedin]
+<br clear="right" />
 
-<br />
+---
 
-### Languages and Tools:
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/javascript" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/typescript" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/react" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/nodedotjs" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/express/green" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/docker" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/redis" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/postgresql" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/mongodb" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/git/F1502F" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/github/967bb6" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/swagger" />][tech_anchor]
-[<img align="left" width="22px" src="https://cdn.simpleicons.org/jest" />][tech_anchor]
+## 🛠️ My Toolbox
 
-<br />
-<br />
+<p align="center">
+  <img alt="JavaScript, TypeScript, Node.js, Express, React, PostgreSQL, MongoDB, Redis, Docker, Git, GitHub, Jest" src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,postgres,mongodb,redis,docker,git,github,jest&perline=6" />
+  <br /><br />
+  <img alt="Swagger" src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+</p>
 
-<details>
-  <summary>:zap: GitHub Stats</summary>
-  <img align="left" alt="Anna's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=ahmedyousef&show_icons=true&hide_border=true" />
-</details>
+---
 
-<details>
-  <summary>:zap: Most Used Languages</summary>
-<img align="left" alt="Anna's GitHub Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedyosuef" />
-</details>
+## 📊 GitHub at a Glance
 
-[twitter]: https://twitter.com/_ahmedyousefx1
+<p align="center">
+  <img height="170" alt="Ahmed's GitHub stats" src="https://github-stats-extended.vercel.app/api?username=AhmedYousef&show_icons=true&hide_border=true&theme=transparent" />
+  <img height="170" alt="Ahmed's most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AhmedYousef&layout=compact&hide_border=true&theme=transparent" />
+</p>
+
+---
+
+<p align="center">
+  💬 <b>Got an idea, a question, or a habit that changed your life?</b><br />
+  <a href="https://www.linkedin.com/in/ahmedyousefx1">Say hi, I'd love to hear it!</a>
+</p>
+
 [linkedin]: https://www.linkedin.com/in/ahmedyousefx1
-[tech_anchor]: #languages-and-tools
